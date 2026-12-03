@@ -1,8 +1,8 @@
 {
-    "versionCode":  24,
-    "versionName":  "1.4.11",
-    "apkUrl":  "https://api.github.com/repos/ChessBadger/UnitedEditSuite-Releases/contents/Varasto-24-ed750fbc49c13fcff264c1eb777f6e71394364bc87357e3bada879ad7c9ebe16.apk?ref=main\u0026version=24",
-    "sha256":  "ed750fbc49c13fcff264c1eb777f6e71394364bc87357e3bada879ad7c9ebe16",
+    "versionCode":  25,
+    "versionName":  "1.4.12",
+    "apkUrl":  "https://api.github.com/repos/ChessBadger/UnitedEditSuite-Releases/contents/Varasto-25-554d5a02e0e09bb7af14e9838d79eab5b8b615c5514051a6dc08c3cc824d5fcb.apk?ref=main\u0026version=25",
+    "sha256":  "554d5a02e0e09bb7af14e9838d79eab5b8b615c5514051a6dc08c3cc824d5fcb",
     "releaseNotes":  "Varasto improvements and fixes.",
-    "publishedAt":  "2026-12-02T19:36:39.2459173+00:00"
+    "publishedAt":  "2026-12-03T23:12:41.6767297+00:00"
 }
