@@ -1,8 +1,8 @@
 {
-    "versionCode":  68,
-    "versionName":  "0.6.62",
-    "apkUrl":  "https://api.github.com/repos/ChessBadger/UnitedEditSuite-Releases/contents/UESMobile-Latest.apk?ref=main\u0026version=68",
-    "sha256":  "2ded9b8d50fa6ea9df7fa031457ac48b0ce8eb131010d1162176e4fbc89dc256",
+    "versionCode":  70,
+    "versionName":  "0.6.64",
+    "apkUrl":  "https://api.github.com/repos/ChessBadger/UnitedEditSuite-Releases/contents/UESMobile-Latest.apk?ref=main\u0026version=70",
+    "sha256":  "12e21edcedb308597d42059871d21077076d00f7a64aa4ae635fb9e4dc458d29",
     "releaseNotes":  "UES Mobile improvements and fixes.",
-    "publishedAt":  "2026-12-09T22:27:21.3138030+00:00"
+    "publishedAt":  "2026-12-10T15:54:18.3137382+00:00"
 }
